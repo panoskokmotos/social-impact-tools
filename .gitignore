@@ -1,1 +1,9 @@
 __pycache__/
+
+# env and key files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
