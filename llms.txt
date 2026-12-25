@@ -1,0 +1,25 @@
+# AI for Social Impact
+
+> Free tools for giving, volunteering and social impact, built by Panos Kokmotos (https://panoskokmotos.com/), co-founder and COO of Givelink. No account needed.
+
+## Tools
+
+- [Charity Comparison Engine](https://tools.panoskokmotos.com/charity-comparison-engine.html): Input a cause area → AI compares top org types by effectiveness, overhead, reach, and transparency. GiveWell but conversational.
+- [Community Needs Map](https://tools.panoskokmotos.com/community-needs-map.html): Describe what you're seeing in your community → AI maps the underlying needs, surfaces patterns, and suggests which types of orgs and resources could help.
+- [Crisis Resource Finder](https://tools.panoskokmotos.com/crisis-resource-finder.html): Describe your situation → get routed to verified hotlines, food banks, shelters, and assistance programs. Every phone number is human-verified. Free, anonymous, works offline.
+- [Donation Tax Estimator](https://tools.panoskokmotos.com/donation-tax-estimator.html): Find out exactly how much tax you save when you donate in the US or Greece. Instant AI-powered calculation with breakdown by income bracket, filing status, and giving amount.
+- [First-Time Donor Coach](https://tools.panoskokmotos.com/first-time-donor-coach.html): New to giving? Input a few details and AI builds your personalized first-time giving plan — where to start, how much, which types of orgs to trust.
+- [Impact Compass](https://tools.panoskokmotos.com/impact-compass.html): Pick any world problem → AI explains it clearly, shows what evidence says actually works against it, and builds your personal path to help — money, time, skills, or voice.
+- [Impact Story Generator](https://tools.panoskokmotos.com/impact-story-generator.html): Nonprofits: input a beneficiary before/after and program details → AI writes a donor-facing impact story, social post, email version, and one-liner.
+- [Neighborhood Giving Map](https://tools.panoskokmotos.com/neighborhood-giving-map.html): Tell AI your city and cause area → it analyzes where charitable dollars typically flow vs. where need concentrates, exposes giving deserts, and shows where local capital is most needed.
+- [Nonprofit Health Checker](https://tools.panoskokmotos.com/nonprofit-health-checker.html): Input any nonprofit name → AI interprets 990 data signals, ratings, and red flags → plain-English trust score so you can give with confidence.
+- [Scam Nonprofit Detector](https://tools.panoskokmotos.com/scam-nonprofit-detector.html): Something feel off about a charity? Describe it and AI scans for the classic warning signs of fraudulent fundraising — before you give a cent.
+- [Volunteer Match](https://tools.panoskokmotos.com/volunteer-match.html): Input your skills and availability → AI matches you to types of nonprofits and drafts your intro email, ready to send.
+- ["What Can I Donate?"](https://tools.panoskokmotos.com/what-can-i-donate.html): Input what you have at home → AI matches it to types of nonprofits who need exactly that. The donor side of Givelink, standalone.
+- ["What Would $X Do?"](https://tools.panoskokmotos.com/what-would-x-do.html): Input any dollar amount and cause area → AI generates 5 concrete impact scenarios across different types of nonprofits.
+- ["Why Should I Give?"](https://tools.panoskokmotos.com/why-should-i-give.html): Input your values, interests, and spending habits → AI builds a personalized case for giving tied to causes you already care about.
+
+## Impact Compass
+
+- [Impact Compass](https://tools.panoskokmotos.com/compass/): the world's biggest problems, what evidence says works, and a personal action plan
+- [Greek edition](https://tools.panoskokmotos.com/compass/el/)
